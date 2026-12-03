@@ -8,7 +8,7 @@ To identify tomato leaf diseases through image analysis.
 
 ## Technologies
 - Image Processing
-- Python (include only if used in your project)
+- Python 
 
 ## Project Presentation
 The project presentation is available in this repository:
